@@ -1,0 +1,1 @@
+Automated data retrieval script for TDS GA6 Q2 chart. Accesses the dynamic chart, retrieves the exact date-value mapping, builds the JSON object with the correct assignment ID, and pushes the result along with README.md and extract.txt to the student's public GitHub repository.
